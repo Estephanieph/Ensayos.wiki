@@ -1,6 +1,4 @@
 
-#GIT y GITHUB
-***
 ##¿Qué es Git?
 ***
 >Es un controlador de versiones (gestión de los diversos cambios que se realizan sobre los elementos de un código) diseñado por Linus Torvalds, pensando en la eficiencia y la confiabilidad del mantenimiento de versiones de aplicaciones cuando estas tienen un gran número de archivos de código fuente o SCM (Source Code Management).  
