@@ -12,11 +12,16 @@
      
 ###*¿Qué nos aporta Git?
 ***
-*Auditoria del código: saber quién ha tocado qué y cuándo
-*Control sobre cómo ha cambiado nuestro proyecto con el paso del  tiempo
-*Volver atrás de una forma rápida
+*Auditoria del código: saber quién ha tocado qué y cuándo.
+***
+*Control sobre cómo ha cambiado nuestro proyecto con el paso del  tiempo.
+***
+*Volver atrás de una forma rápida-
+***
 *Control de versiones a través de etiquetas:versión 1.0, versión 1.0.1, etc, Gracias a Git sabremos exactamente que había en cada una de ellas y las diferencias entre cualquiera de ellas.
-*Mejora la capacidad de trabajar en equipo
+***
+*Mejora la capacidad de trabajar en equipo.
+***
 *Merging y branching extremadamente eficientes
 ***
 ##¿Qué es GitHub?
