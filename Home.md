@@ -15,7 +15,7 @@
 *Auditoria del código: saber quién ha tocado qué y cuándo
 *Control sobre cómo ha cambiado nuestro proyecto con el paso del  tiempo
 *Volver atrás de una forma rápida
-*>Control de versiones a través de etiquetas:versión 1.0, versión 1.0.1, etc, Gracias a Git sabremos exactamente que había en cada una de ellas y las diferencias entre cualquiera de ellas.
+*Control de versiones a través de etiquetas:versión 1.0, versión 1.0.1, etc, Gracias a Git sabremos exactamente que había en cada una de ellas y las diferencias entre cualquiera de ellas.
 *Mejora la capacidad de trabajar en equipo
 *Merging y branching extremadamente eficientes
 ***
@@ -26,11 +26,11 @@
 >Github aloja nuestro código y un backup de todo el proyecto completo y junto con esto todo el historial de modificaciones que el código ha sufrido desde el primer día, y nos brinda herramientas útiles para el trabajo en equipo.
 ***
 ###*Herramientas de trabajo en equipo
-       >Un sistema de seguimiento de problemas que permite que los miembros detallen un problema con el software o realizar anotaciones que se deseen realizar
+>Un sistema de seguimiento de problemas que permite que los miembros detallen un problema con el software o realizar anotaciones que se deseen realizar
 ***
-	>Una herramienta de revisión de código, en la que se pueden hacer anotaciones en cualquier punto de un fichero y debatir sobre los cambios.
+>Una herramienta de revisión de código, en la que se pueden hacer anotaciones en cualquier punto de un fichero y debatir sobre los cambios.
 ***
-	>Un visor de ramas en el cual se comparan los progresos realizados en distintas ramas del repositorio.
+>Un visor de ramas en el cual se comparan los progresos realizados en distintas ramas del repositorio.
 ***       
 > GitHub provee de funcionalidades para hacer un fork (clonar un repositorio ajeno, alojarlo en nuestra cuenta y modificar cosas de este) y enviar un pull al dueño ( él podrá analizar los cambios y adjuntarlo con su repositorio si la contribución le parece interesante)
 ***
