@@ -155,7 +155,7 @@ backend y la base de datos sin recargar la página usando AJAX o
 WebSockets, recibir esos datos y cambiar el diseño entero del sitio. jQuery
 hace todo esto fácil pero no es el único framework de Javascript
 ***
-#CONCEPTO DE LENGUAJE CSS
+##CONCEPTO DE LENGUAJE CSS
 >CSS es un lenguaje utilizado en la presentación de documentos HTML. Un
 documento HTML viene siendo coloquialmente “una página web”. Entonces
 podemos decir que el lenguaje CSS sirve para organizar la presentación y aspecto
